@@ -1,5 +1,7 @@
 1.Write a Python program to print a simple grid using lists.
+
 2.Write a Python program to read an ASCII grid, find the start S, and list all task cells T.
+
 3.Write a Python program to implement a simple Number Guessing Game:
 
 The program should randomly select a secret number between .
